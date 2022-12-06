@@ -16,5 +16,5 @@ Berikut prinsip kerja alat
 * Master meneruskan mengirimkan nilai bacaan sensor ke topic MQTT secara bergantian dengan koneksi internet melalui WiFi
 
 Jarak Maksimal Transmisi data (Antena LoRa 915Mhz — 5dBi — 17,5cm)
-* Di dalam rumah -> luar (Hambatan beberapa rumah) = 150m
-* LoS (Hambatan beberapa pohon) = 310m
+* Dengan Hambatan (Hambatan beberapa rumah) = 150m
+* Line Of Sight (Hambatan beberapa pohon) = 310m
